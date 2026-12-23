@@ -85,6 +85,12 @@ You can also choose a custom install location:
 PREFIX="$HOME/tools" ./install.sh
 ```
 
+Uninstall (use the same `PREFIX` or `BINDIR` as for the installation):
+
+```sh
+make uninstall
+```
+
 ### Windows PowerShell
 
 Build the executable:
